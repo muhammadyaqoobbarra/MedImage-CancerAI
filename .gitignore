@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+venv/
+.venv/
+
+# Models (too large)
+models/*.dat
+models/*.caffemodel
+models/*.weights
+
+# Generated
+reports/
+logs/
+*.mp4
+*.avi
+
+# OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
